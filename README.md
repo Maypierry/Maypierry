@@ -1,4 +1,4 @@
-# Olá! Eu sou a Mayara 👋
+# Olá! Me chamo Mayara 👋
 
 🎓 Estudante de Engenharia da Computação.
 
