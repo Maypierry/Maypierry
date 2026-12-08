@@ -1,16 +1,31 @@
-## Hi there 👋
+# Olá! Eu sou a Mayara 👋
 
-<!--
-**Maypierry/Maypierry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia da Computação.
 
-Here are some ideas to get you started:
+Tenho interesse em tecnologia e desenvolvimento de software. Gosto de aprender na prática, explorar ferramentas e transformar ideias em projetos funcionais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Interesses e tecnologias
+
+- Programação em C
+- Lógica de programação
+- Git e GitHub
+- Desenvolvimento de software
+- Integração com bibliotecas e dispositivos
+
+## 🚀 Projeto em destaque
+
+### [Controle de Impressora Térmica Elgin i8/i9](https://github.com/Maypierry/Projeto_Impressora_Elgin)
+
+Projeto acadêmico desenvolvido em equipe, utilizando C para comunicação e controle de impressoras térmicas Elgin. O repositório reúne o código, a documentação e os registros dos testes práticos.
+
+## 🌱 Em desenvolvimento
+
+**Someday Club** — projeto pessoal em desenvolvimento para organizar encontros entre amigos próximos. É um espaço de experimentação e aprendizado que mantenho voltado ao meu círculo de amizades.
+
+## 📫 Contato
+
+- [LinkedIn](https://www.linkedin.com/in/maypierry/)
+
+---
+
+*Aprendendo, criando e evoluindo um projeto de cada vez.*
